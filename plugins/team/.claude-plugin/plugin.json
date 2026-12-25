@@ -1,0 +1,7 @@
+{
+  "name": "team",
+  "description": "Planner, developer and QA agents plus a /solve skill that coordinates them from plan to passing tests.",
+  "author": {
+    "name": "Arshad"
+  }
+}

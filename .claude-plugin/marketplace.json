@@ -1,0 +1,16 @@
+{
+  "name": "ai-team",
+  "owner": {
+    "name": "Arshad"
+  },
+  "metadata": {
+    "description": "An AI dev team for Claude Code: planner, developer and QA agents."
+  },
+  "plugins": [
+    {
+      "name": "team",
+      "source": "./plugins/team",
+      "description": "A planner, developer and QA agent team with a /solve workflow that plans, builds and tests a task."
+    }
+  ]
+}
