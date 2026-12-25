@@ -25,7 +25,9 @@ Open your project in Claude Code and run:
 /team:solve <describe the task>
 ```
 
-The workflow (Claude talks to you in Bangla):
+When you pick the command from the slash menu, press **Tab** to fill it in, then type your task. Pressing **Enter** in the menu sends the command right away. If that happens, Claude asks for the task and you can type it as your next message.
+
+The workflow (Claude talks to you in English):
 
 1. **team:planner** studies the project and writes a plan. You review it.
 2. Give feedback until you reply `approved`. No files change before that.
